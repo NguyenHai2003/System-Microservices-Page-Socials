@@ -1,0 +1,11 @@
+enum RelationshipStatus {
+  SINGLE = 'SINGLE',
+  IN_A_RELATIONSHIP = 'IN_A_RELATIONSHIP',
+  ENGAGED = 'ENGAGED',
+  MARRIED = 'MARRIED',
+  ITS_COMPLICATED = 'ITS_COMPLICATED',
+  SEPARATED = 'SEPARATED',
+  DIVORCED = 'DIVORCED'
+}
+
+export { RelationshipStatus }
